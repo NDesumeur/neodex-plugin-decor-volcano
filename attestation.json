@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorvolcano",
   "repo": "NDesumeur/neodex-plugin-decor-volcano",
-  "version": "1.0.0",
-  "sha256": "71dcb50063d2c5e9c1301e49eefafcef52b64575919dbe7aee53e0315e75464a",
-  "approvedAt": "2026-11-22T19:05:25.686Z",
+  "version": "1.1.0",
+  "sha256": "7549ba9380311c0b63319638566deed4bfe62c8cbe365a448f5d645be096be6b",
+  "approvedAt": "2026-12-25T02:28:42.216Z",
   "neobase": ">=4.1.0",
-  "signature": "1Tb9Ui+SG3XoLuxbOSDbPCOw+P5m1OtB1TQ5ugUtJpCrTeQdxsHJYDmLVYxHSz6fVwmN8WcUD8n1VVVTzW7eBA=="
+  "signature": "eOTlsmBfUgDpjNqZrunc4fvxu8IVqFghpFtB6HcGbSLMbhzpmlQa7O1La4npbSrk1XygwPRsjfYSD4Ik4zZwAw=="
 }
